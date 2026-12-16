@@ -9,4 +9,4 @@
 * 🛠️ **Arsenal Técnico:** Python, Java, PHP, C++, HTML5, CSS3, Bootstrap, Git, GitHub y Odoo.
 * 🌍 **Modalidad & Enfoque:** 100% Remoto • Fortaleciendo mi inglés técnico y construyendo soluciones escalables.
 
-📫 **Contacto:** [GitHub](https://github.com/YoneiberCode) • `yoneiberun2023@gmail.com`
+📫 **Contacto:** [GitHub](https://github.com/YoneiberCode) • `yoneiberun2023@gmail.com` 
